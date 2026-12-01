@@ -110,7 +110,7 @@ The combined screenshot displays an LM386 schematic and an approximately ±4 V w
 2. Open [`hardware/cmpe110_lab_amp_finished.kicad_pro`](hardware/cmpe110_lab_amp_finished.kicad_pro).
 3. Open the schematic editor to review the circuit or the PCB editor to inspect placement and routing.
 
-The repository keeps the editable KiCad project, selected evidence images, the DRC result, this project description, and [`resume.md`](resume.md). The academic submission report is maintained separately.
+The repository keeps the editable KiCad project, selected evidence images, the DRC result, this project description, and [`docs/resume.md`](docs/resume.md). The academic submission report is maintained separately.
 
 ## References
 
