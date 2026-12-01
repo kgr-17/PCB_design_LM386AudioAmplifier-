@@ -103,11 +103,6 @@ The [4 Ω generic-bridge screenshot](docs/images/generic-bridge-4ohm.png) uses a
 
 The combined screenshot displays an LM386 schematic and an approximately ±4 V waveform. The schematic window is titled `Draft2.asc` and the waveform `Draft1.raw`; the displayed trace is interpreted separately from the LM386 model calculation.
 
-## Assembly and bench demonstration
-
-![Powered amplifier and speaker on the lab bench](docs/images/bench-test.jpg)
-
-The assembled v2.1 PCB includes the amplifier ICs, rotary volume controls, capacitors, resistors, terminal blocks, switch, and mounting hardware. The bench setup connects the board to an audio source and speaker. The illuminated indicator documents the powered setup. The photographs show the assembled hardware and bench connections.
 
 ## Open the project
 
